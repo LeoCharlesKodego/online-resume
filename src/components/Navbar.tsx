@@ -9,6 +9,7 @@ const navLinks = [
   { name: 'Projects', href: '#projects' },
   { name: 'Experience', href: '#experience' },
   { name: 'Contact', href: '#contact' },
+  { name: 'Showcase', href: `${import.meta.env.BASE_URL}portfolio.html` },
 ];
 
 const Navbar = () => {
