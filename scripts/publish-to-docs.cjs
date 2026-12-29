@@ -31,3 +31,7 @@ if (!fs.existsSync(distDir)) {
 rmrf(docsDir);
 copyDir(distDir, docsDir);
 console.log('Published dist/ -> docs/');
+
+// Make the showcase page the homepage and keep the React site as resume.html
+fs.renameSync(path.join(docsDir, 'index.html'), path.join(docsDir, 'resume.html'));
+fs.copyFileSync(path.join(docsDir, 'portfolio.html'), path.join(docsDir, 'index.html'));
